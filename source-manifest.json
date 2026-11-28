@@ -10,8 +10,10 @@
     "source.tar.gz.part07",
     "source.tar.gz.part08",
     "source.tar.gz.part09",
-    "source.tar.gz.part10"
+    "source.tar.gz.part10",
+    "source.tar.gz.part11"
   ],
-  "sha256": "5a258594903e2bfdfd840c23c4330a570133eeeb6658d5c9500cdde51436a760",
-  "bytes": 43643140
+  "sha256": "30ab72ff42d861a68b1c50d33cb63b99ffca1f97f11450778a4093a31154cd13",
+  "bytes": 46254931,
+  "release": "bilingual-neulis-ai-workflow-2026-11-28"
 }
