@@ -3,5 +3,37 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/projects/driving-23m-vnd-revenue-in-48-hours-for-a-startup’s-employee-package-management-platform",
+      "destination": "/projects/bd-internal-tool",
+      "permanent": true
+    },
+    {
+      "source": "/work/driving-23m-vnd-revenue-in-48-hours-for-a-startup’s-employee-package-management-platform",
+      "destination": "/projects/bd-internal-tool",
+      "permanent": true
+    },
+    {
+      "source": "/en/projects/driving-23m-vnd-revenue-in-48-hours-for-a-startup’s-employee-package-management-platform",
+      "destination": "/en/projects/bd-internal-tool",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/driving-23m-vnd-revenue-in-48-hours-for-a-startup’s-employee-package-management-platform",
+      "destination": "/en/projects/bd-internal-tool",
+      "permanent": true
+    },
+    {
+      "source": "/vi/projects/driving-23m-vnd-revenue-in-48-hours-for-a-startup’s-employee-package-management-platform",
+      "destination": "/vi/projects/bd-internal-tool",
+      "permanent": true
+    },
+    {
+      "source": "/vi/work/driving-23m-vnd-revenue-in-48-hours-for-a-startup’s-employee-package-management-platform",
+      "destination": "/vi/projects/bd-internal-tool",
+      "permanent": true
+    }
+  ]
 }
